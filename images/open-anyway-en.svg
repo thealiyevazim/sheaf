@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif">
+  <!-- Illustration of System Settings → Privacy &amp; Security, not a screenshot. -->
+  <rect width="720" height="300" rx="18" fill="#F5F5F7"/>
+  <text x="36" y="48" font-size="15" font-weight="600" fill="#1D1D1F">Security</text>
+  <rect x="24" y="64" width="672" height="52" rx="12" fill="#FFFFFF"/>
+  <text x="44" y="96" font-size="14" fill="#1D1D1F">Allow applications from</text>
+  <text x="676" y="96" font-size="14" fill="#6E6E73" text-anchor="end">App Store &amp; Known Developers  ⌃</text>
+  <rect x="24" y="128" width="672" height="112" rx="12" fill="#FFFFFF"/>
+  <text x="44" y="164" font-size="14" fill="#1D1D1F">“Sheaf” was blocked to protect your Mac.</text>
+  <rect x="540" y="186" width="136" height="34" rx="8" fill="#FFFFFF" stroke="#C7C7CC"/>
+  <text x="608" y="208" font-size="14" fill="#1D1D1F" text-anchor="middle">Open Anyway</text>
+  <rect x="532" y="178" width="152" height="50" rx="13" fill="none" stroke="#2F6BF2" stroke-width="3"/>
+  <path d="M470 270 C 500 262, 520 250, 540 232" fill="none" stroke="#2F6BF2" stroke-width="3" stroke-linecap="round"/>
+  <path d="M528 230 L 541 231 L 538 244" fill="none" stroke="#2F6BF2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="462" y="282" font-size="13" fill="#2F6BF2" text-anchor="end">Click once — that’s it</text>
+</svg>
